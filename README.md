@@ -100,7 +100,7 @@ The following documents were developed as part of the assessment:
 | 03 | Security Control Assessment | [View Excel](https://github.com/Isaiah-cy/Third-Party-Vendor-Security-Risk-Assessment/blob/main/Documents/03%20Security%20Control%20Assessment%20(1).xlsx) |
 | 04 | Third-Party Risk Register | [View Excel](https://github.com/Isaiah-cy/Third-Party-Vendor-Security-Risk-Assessment/blob/main/Documents/04%20Third%20Party%20Risk%20Register.xlsx) |
 | 05 | Risk Treatment Plan | [View Excel](https://github.com/Isaiah-cy/Third-Party-Vendor-Security-Risk-Assessment/blob/main/Documents/05%20Risk%20Treatment%20Plan%20(1).xlsx) |
-| 06 | Vendor Security Assessment Report | [View Word](./Deliverables/06%20Vendor%20Security%20Assessment%20Report.docx) |
+| 06 | Vendor Security Assessment Report | [View Word](https://github.com/Isaiah-cy/Third-Party-Vendor-Security-Risk-Assessment/blob/main/Documents/06%20Vendor%20Security%20Assessment%20Report%20(1).docx) |
 | 07 | Management Approval Memo | [View Word](./Deliverables/07%20Management%20Approval%20Memo.docx) |
 
 ## 9. Tools Used
