@@ -95,7 +95,7 @@ The following documents were developed as part of the assessment:
 
 | No. | Deliverable | Document |
 |---|---|---|
-| 01 | Vendor Onboarding and Inherent Risk Assessment | [View Excel](./Deliverables/01%20Vendor%20Onboarding%20Assessment.xlsx) |
+| 01 | Vendor Onboarding and Inherent Risk Assessment | [View Excel](https://github.com/Isaiah-cy/Third-Party-Vendor-Security-Risk-Assessment/blob/main/Documents/01%20Vendor%20Onboarding%20Assessment.xlsm.xlsx) |
 | 02 | Security Evidence Review | [View Excel](./Deliverables/02%20Security%20Evidence%20Review.xlsx) |
 | 03 | Security Control Assessment | [View Excel](./Deliverables/03%20Security%20Control%20Assessment.xlsx) |
 | 04 | Third-Party Risk Register | [View Excel](./Deliverables/04%20Third%20Party%20Risk%20Register.xlsx) |
